@@ -16,4 +16,3 @@ async def say_hello(name: str):
 async def fist_app():
 pass
 
-#jwdjkl;wjdlwk
