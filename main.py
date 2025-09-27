@@ -13,6 +13,7 @@ async def say_hello(name: str):
     return {"message": f"Hello {name}"}
 
 @app.post("/")
-async def test():
+async def fist_app():
 pass
 
+#jwdjkl;wjdlwk
