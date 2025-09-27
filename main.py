@@ -11,3 +11,8 @@ async def root():
 @app.get("/hello/{name}", tags=["Hello"])
 async def say_hello(name: str):
     return {"message": f"Hello {name}"}
+
+@app.post("/")
+async def test():
+pass
+
